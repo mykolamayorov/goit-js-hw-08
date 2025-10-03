@@ -1,0 +1,45 @@
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.gallery {
+  width: 1128px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px auto;
+}
+
+.gallery-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gallery-link {
+  width: 360px;
+  height: 200px;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gallery-link:hover {
+  transform: scale(1.04);
+}
+
+.gallery-link img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.basicLightbox {
+  background: rgba(46, 47, 66, 0.9);
+}
